@@ -13,7 +13,7 @@ Cloud & DevOps Engineer | ICT Programming Graduate | Passionate about Cloud Infr
 - 🚀 Passionate about Cloud Infrastructure, Automation, and CI/CD
 - 🔧 Experienced with AWS, Terraform, Docker, Kubernetes, GitLab CI/CD, and Linux
 - 🌱 Currently expanding my knowledge in Cloud Engineering and DevOps best practices
-- 📫 Reach me at **batool.taher124@gmail.com**
+- 📫 Reach me at **batool.isa64@gmail.com**
 
 ---
 
